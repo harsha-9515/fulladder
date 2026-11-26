@@ -1,0 +1,2 @@
+# fulladder
+BASIC VERILOG CODE FOR HALF ADDER
